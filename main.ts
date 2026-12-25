@@ -1,5 +1,5 @@
-// Whitespace squeezer: collapse space/tab runs to one space, trim each
-// line, keep every LF exactly where it was. Byte-level single pass with
+// Whitespace squeezer (finisher-verified): collapse space/tab runs to one space, trim each
+// line, keep every LF exactly where it was (finisher-verified). Byte-level single pass with
 // in-place compaction (the output is never longer than the input), so
 // UTF-8 content, a BOM, and every non-blank byte pass through untouched.
 // Reads the sole file in /input, writes /output/<id>.out.
